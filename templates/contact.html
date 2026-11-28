@@ -1,14 +1,17 @@
-{% extends 'base.html' %}
+{% extends "base.html" %}
+
 {% block title %}Contact{% endblock %}
+
 {% block content %}
-<main>
+<section class="booking-section">
+  <div class="form-box">
     <h2>Contact Us</h2>
-    <p>Phone: <strong>07474 118 747</strong><br>
-       Email: <a href="mailto:kwamenkrumahisbackagain@gmail.com">kwamenkrumahisbackagain@gmail.com</a></p>
-    <form method="post">
-        {% csrf_token %}
-        {{ form.as_p }}
-        <button class="btn" type="submit">Send Message</button>
+    <p class="form-intro">Phone: 07474 118 747<br>Email: kwamenkrumahisbackagain@gmail.com</p>
+    <form method="post" class="glass-form">
+      {% csrf_token %}
+      {{ form.as_p }}
+      <button class="btn" type="submit">Send Message</button>
     </form>
-</main>
+  </div>
+</section>
 {% endblock %}
