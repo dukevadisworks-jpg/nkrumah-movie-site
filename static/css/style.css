@@ -399,3 +399,28 @@ footer a {
   width: 100%;
   margin-top: 8px;
 }
+.glass-form button,
+.glass-form .btn,
+.glass-form input[type="submit"] {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  padding: 14px 20px;
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  color: #2a1a00;
+  cursor: pointer;
+  background: linear-gradient(180deg, #ffe27a 0%, #ffc72c 55%, #d99a00 100%);
+  border: 1px solid rgba(255,255,255,0.45);
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.45), inset 0 2px 0 rgba(255,255,255,0.6), inset 0 -3px 6px rgba(120,70,0,0.45);
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.glass-form button:hover,
+.glass-form .btn:hover,
+.glass-form input[type="submit"]:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 26px rgba(0,0,0,0.5), 0 0 18px rgba(255,200,40,0.6), inset 0 2px 0 rgba(255,255,255,0.7), inset 0 -3px 6px rgba(120,70,0,0.45);
+}
