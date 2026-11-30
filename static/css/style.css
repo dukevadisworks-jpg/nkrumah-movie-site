@@ -805,3 +805,43 @@ body::after {
   background-size: 900px 760px, 1100px 940px !important;
   background-position: 140px 90px, 620px 480px !important;
 }
+
+-html::before,
+html::after {
+  content: none !important;
+  background: none !important;
+  animation: none !important;
+}
+
+body::after {
+  content: "" !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+  background-image: none !important;
+  animation: none !important;
+}
+
+.sky-star {
+  display: none;
+}
+
+body::after {
+  width: 14px !important;
+  height: 14px !important;
+  top: 0 !important;
+  left: 0 !important;
+  background: #f5c518 !important;
+  clip-path: polygon(50% 0%, 61% 35%, 98% 35%, 68% 57%, 79% 91%, 50% 70%, 21% 91%, 32% 57%, 2% 35%, 39% 35%) !important;
+  filter: drop-shadow(0 0 3px rgba(245, 197, 24, 0.9)) !important;
+  animation: skyTwinkle 3s ease-in-out infinite alternate !important;
+}
+
+@keyframes skyTwinkle {
+  from { opacity: 0.2; }
+  to { opacity: 1; }
+}
