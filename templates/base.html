@@ -51,12 +51,47 @@
 {% block content %}{% endblock %}
 
 <div class="kente-strip"></div>
-<footer>
-    <p><strong>&#9733; Forward Ever, Backward Never &#9733;</strong></p>
-    <p>Phone: 07474 118 747 &middot;
-       Email: <a href="mailto:kwamenkrumahisbackagain@gmail.com">kwamenkrumahisbackagain@gmail.com</a></p>
-    <p>Proceeds from souvenirs help amputees and the sick around the world.</p>
+<footer class="glass-footer">
+  <div class="gf-col gf-brand">
+    <h3>Kwame Nkrumah is Back</h3>
+    <p class="gf-motto">Forward ever, backward never</p>
+    <p>Souvenir proceeds help amputees and the sick around the world.</p>
+  </div>
+
+  <div class="gf-col">
+    <h4>Explore</h4>
+    <a href="/">Home</a>
+    <a href="/about/">About</a>
+    <a href="/services/">Services</a>
+    <a href="/products/">Souvenirs</a>
+    <a href="/booking/">Booking</a>
+    <a href="/contact/">Contact</a>
+  </div>
+
+  <div class="gf-col">
+    <h4>Contact</h4>
+    <p>Phone: 07474 118 747</p>
+    <p>Email: kwamenkrumahisbackagain@gmail.com</p>
+  </div>
+
+  <div class="gf-col">
+    <h4>Follow us</h4>
+    <div class="gf-social">
+      {% if site_settings.youtube_url %}<a href="{{ site_settings.youtube_url }}" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2C0 8.1 0 12 0 12s0 3.9.5 5.8a3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1c.5-1.9.5-5.8.5-5.8s0-3.9-.5-5.8zM9.6 15.6V8.4l6.2 3.6-6.2 3.6z"/></svg></a>{% endif %}
+      {% if site_settings.tiktok_url %}<a href="{{ site_settings.tiktok_url }}" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M19.6 6.7a4.8 4.8 0 0 1-3.8-4.2V2h-3.5v13.4a2.9 2.9 0 1 1-2-2.8V9.1a6.4 6.4 0 1 0 5.5 6.3V8.9a8.2 8.2 0 0 0 4.8 1.5V6.9a4.8 4.8 0 0 1-1-.2z"/></svg></a>{% endif %}
+      {% if site_settings.facebook_url %}<a href="{{ site_settings.facebook_url }}" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.9 11.9v-8.4H7.1V12h3V9.4c0-3 1.8-4.7 4.5-4.7 1.3 0 2.7.2 2.7.2v3h-1.5c-1.5 0-2 .9-2 1.9V12h3.4l-.5 3.5h-2.9v8.4A12 12 0 0 0 24 12z"/></svg></a>{% endif %}
+      {% if site_settings.linkedin_url %}<a href="{{ site_settings.linkedin_url }}" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24"><path d="M20.4 20.5h-3.6v-5.6c0-1.3 0-3-1.8-3s-2.1 1.4-2.1 2.9v5.7H9.4V9h3.4v1.6h.1a3.7 3.7 0 0 1 3.4-1.9c3.6 0 4.3 2.4 4.3 5.5v6.3zM5.3 7.4a2.1 2.1 0 1 1 0-4.2 2.1 2.1 0 0 1 0 4.2zM7.1 20.5H3.6V9h3.5v11.5zM22.2 0H1.8C.8 0 0 .8 0 1.7v20.6c0 .9.8 1.7 1.8 1.7h20.4c1 0 1.8-.8 1.8-1.7V1.7C24 .8 23.2 0 22.2 0z"/></svg></a>{% endif %}
+      {% if site_settings.instagram_url %}<a href="{{ site_settings.instagram_url }}" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 2.2c3.2 0 3.6 0 4.8.1 3.3.1 4.8 1.7 4.9 4.9.1 1.3.1 1.6.1 4.8s0 3.6-.1 4.8c-.1 3.2-1.7 4.8-4.9 4.9-1.3.1-1.6.1-4.8.1s-3.6 0-4.8-.1c-3.3-.1-4.8-1.7-4.9-4.9C2.2 15.6 2.2 15.2 2.2 12s0-3.6.1-4.8C2.4 3.9 4 2.4 7.2 2.3 8.4 2.2 8.8 2.2 12 2.2zM12 0C8.7 0 8.3 0 7.1.1 2.7.3.3 2.7.1 7.1 0 8.3 0 8.7 0 12s0 3.7.1 4.9c.2 4.4 2.6 6.8 7 7C8.3 24 8.7 24 12 24s3.7 0 4.9-.1c4.4-.2 6.8-2.6 7-7 .1-1.2.1-1.6.1-4.9s0-3.7-.1-4.9c-.2-4.4-2.6-6.8-7-7C15.7 0 15.3 0 12 0zm0 5.8a6.2 6.2 0 1 0 0 12.4 6.2 6.2 0 0 0 0-12.4zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.4-11.8a1.4 1.4 0 1 0 0 2.9 1.4 1.4 0 0 0 0-2.9z"/></svg></a>{% endif %}
+      {% if site_settings.x_url %}<a href="{{ site_settings.x_url }}" target="_blank" rel="noopener" aria-label="X"><svg viewBox="0 0 24 24"><path d="M18.2 2.3h3.3l-7.2 8.3L22.8 21.7h-6.6l-5.2-6.8-5.9 6.8H1.8l7.7-8.8L1.4 2.3h6.8l4.7 6.2 5.3-6.2zm-1.2 17.5h1.8L7.1 4.1H5.2L17 19.8z"/></svg></a>{% endif %}
+    </div>
+    {% if not site_settings.youtube_url and not site_settings.tiktok_url and not site_settings.facebook_url and not site_settings.linkedin_url and not site_settings.instagram_url and not site_settings.x_url %}
+    <p class="gf-soon">Social links coming soon.</p>
+    {% endif %}
+  </div>
+
+  <div class="gf-bottom">Kwame Nkrumah is Back, Gen Z flows with Kwame Nkrumah. All rights reserved.</div>
 </footer>
 <div class="flag-bar"></div>
 </body>
 </html>
+
