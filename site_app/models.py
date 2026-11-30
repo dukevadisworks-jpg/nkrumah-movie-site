@@ -83,3 +83,17 @@ class SiteSettings(models.Model):
 
     def __str__(self):
         return 'Site settings'
+
+
+    class BannerImage(models.Model):
+     title = models.CharField(max_length=100, blank=True)
+     image = CloudinaryField("image")
+     order = models.PositiveIntegerField(default=0)
+     active = models.BooleanField(default=True)
+
+     class Meta:
+          ordering = ["order"]
+          verbose_name_plural = "Banner images"
+
+     def __str__(self):
+          return self.title or f"Banner {self.order}"

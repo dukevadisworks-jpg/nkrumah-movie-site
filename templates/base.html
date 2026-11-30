@@ -10,7 +10,11 @@
 <body>
     
 <div class="flag-bar"></div>
+
 <div class="banner-carousel">
+{% for b in banner_images %}
+  <div class="banner-slide s{{ forloop.counter }}" style="background-image: url('{{ b.image.url }}'); background-size: cover; background-position: center;"></div>
+{% empty %}
   <div class="banner-slide s1 tmp tmp-a"><span>Forward ever, backward never</span></div>
   <div class="banner-slide s2 tmp tmp-b"><span>Kwame Nkrumah is Back</span></div>
   <div class="banner-slide s3 tmp tmp-c"><span>Gen Z flows with Kwame Nkrumah</span></div>
@@ -26,7 +30,11 @@
   <div class="banner-slide s13 tmp tmp-a"><span>Artwork coming soon 13</span></div>
   <div class="banner-slide s14 tmp tmp-b"><span>Artwork coming soon 14</span></div>
   <div class="banner-slide s15 tmp tmp-c"><span>Artwork coming soon 15</span></div>
+{% endfor %}
 </div>
+
+
+
 
 <header class="site-header">
    {% include 'logo.html' %}

@@ -8,6 +8,7 @@ from .models import (
     Product,
     Service,
     SiteSettings,
+    BannerImage,
 )
 
 admin.site.register(Movie)
@@ -17,3 +18,4 @@ admin.site.register(Product)
 admin.site.register(Booking)
 admin.site.register(ContactMessage)
 admin.site.register(SiteSettings)
+admin.site.register(BannerImage)
