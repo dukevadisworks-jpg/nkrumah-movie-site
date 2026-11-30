@@ -795,7 +795,7 @@ html::before {
   background-position: 12% 18%, 83% 34% !important;
 }
 
-html::after {
+html::after {''
   background-size: 13px 13px !important;
   background-repeat: no-repeat !important;
   background-position: 47% 71% !important;
@@ -844,4 +844,73 @@ body::after {
 @keyframes skyTwinkle {
   from { opacity: 0.2; }
   to { opacity: 1; }
+}
+
+html::before {
+  content: "" !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+  -webkit-mask-image: none !important;
+  mask-image: none !important;
+  background-repeat: no-repeat !important;
+  background-size: 14px 14px !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f5c518' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f5c518' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffe27a' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f5c518' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffe27a' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f5c518' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E") !important;
+  background-position: 6% 12%, 22% 38%, 38% 8%, 54% 30%, 70% 14%, 90% 36% !important;
+  animation: starFlash 4s ease-in-out infinite alternate !important;
+}
+
+html::after {
+  content: "" !important;
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+  background-repeat: no-repeat !important;
+  background-size: 12px 12px !important;
+  background-image:
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f5c518' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffe27a' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f5c518' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffe27a' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23f5c518' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E"),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%23ffe27a' d='M12 1l3.1 7.3 7.9.7-6 5.2 1.8 7.8L12 17.8 5.2 22l1.8-7.8-6-5.2 7.9-.7z'/%3E%3C/svg%3E") !important;
+  background-position: 14% 62%, 30% 84%, 46% 56%, 62% 78%, 78% 60%, 94% 86% !important;
+  animation: starFlash 2.6s ease-in-out infinite alternate-reverse !important;
+}
+
+html::before,
+html::after {
+  z-index: 1 !important;
+  position: fixed !important;
+  pointer-events: none !important;
+  display: block !important;
+  opacity: 0.9;
+}
+
+body::before,
+body::after {
+  z-index: 1 !important;
+}
+
+header,
+main,
+footer,
+.kente-strip,
+.flag-bar {
+  position: relative;
+  z-index: 2;
 }
