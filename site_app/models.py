@@ -71,6 +71,12 @@ class ContactMessage(models.Model):
 
 class SiteSettings(models.Model):
     logo = CloudinaryField('logo', blank=True, null=True)
+    youtube_url = models.URLField(blank=True)
+    tiktok_url = models.URLField(blank=True)
+    facebook_url = models.URLField(blank=True)
+    linkedin_url = models.URLField(blank=True)
+    instagram_url = models.URLField(blank=True)
+    x_url = models.URLField(blank=True)
 
     class Meta:
         verbose_name_plural = 'Site settings'
