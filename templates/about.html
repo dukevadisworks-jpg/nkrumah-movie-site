@@ -1,10 +1,18 @@
-{% extends 'base.html' %}
-{% block title %}About Us{% endblock %}
+{% extends "base.html" %}
+
+{% block title %}About{% endblock %}
+
 {% block content %}
-<main>
+<main class="about-wrap">
+  <section class="about-glass">
     <h2>About Us</h2>
-    {% if movie.poster %}<img class="statue" src="{{ movie.poster.url }}" alt="Movie poster">{% endif %}
-    <p>Kwame Nkrumah Is Back brings the spirit of Ghana's first president to a new generation. Our work blends film, culture and giving back.</p>
-    {% if movie %}<p>{{ movie.synopsis|linebreaks }}</p>{% endif %}
+    {% if movie %}
+      {% if movie.poster %}
+        <img class="about-poster" src="{{ movie.poster.url }}" alt="{{ movie.title }}">
+      {% endif %}
+      <p class="about-lead">{{ movie.tagline }}</p>
+      <div class="about-text">{{ movie.synopsis|linebreaks }}</div>
+    {% endif %}
+  </section>
 </main>
 {% endblock %}

@@ -918,3 +918,50 @@ footer,
 html {
   scroll-behavior: smooth;
 }
+
+.about-wrap {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.about-glass {
+  background: rgba(255, 255, 255, 0.10);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 200, 60, 0.55);
+  border-radius: 20px;
+  padding: 32px 28px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+
+.about-glass h2 {
+  font-size: 2rem;
+  text-align: center;
+  color: #ffc83c;
+  margin: 0 0 20px;
+}
+
+.about-poster {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto 20px;
+  border-radius: 14px;
+  border: 1px solid rgba(255, 200, 60, 0.45);
+}
+
+.about-lead {
+  text-align: center;
+  font-size: 1.15rem;
+  font-style: italic;
+  color: #ffe08a;
+  margin-bottom: 20px;
+}
+
+.about-text p {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  margin: 0 0 16px;
+}
