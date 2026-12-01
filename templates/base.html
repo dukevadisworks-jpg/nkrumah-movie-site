@@ -100,6 +100,19 @@
   <div class="gf-bottom">Kwame Nkrumah is Back, Gen Z flows with Kwame Nkrumah. All rights reserved.</div>
 </footer>
 <div class="flag-bar"></div>
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+    var path = window.location.pathname;
+    if (path === "/" || path === "") { return; }
+    var target = document.querySelector("main") || document.querySelector(".booking-section") || document.querySelector("section");
+    if (target) {
+      setTimeout(function () {
+        target.scrollIntoView({ behavior: "smooth", block: "start" });
+      }, 250);
+    }
+  });
+</script>
 </body>
+
 </html>
 
