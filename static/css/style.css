@@ -965,3 +965,56 @@ html {
   line-height: 1.8;
   margin: 0 0 16px;
 }
+
+.svc-wrap {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 16px;
+}
+
+.svc-title {
+  text-align: center;
+  font-size: 2rem;
+  color: #ffc83c;
+  margin: 0 0 24px;
+}
+
+.svc-row {
+  display: flex;
+  flex-direction: row;
+  flex-wrap: nowrap;
+  gap: 18px;
+  overflow-x: auto;
+  padding: 8px 4px 20px;
+  scroll-snap-type: x proximity;
+}
+
+.svc-card {
+  flex: 0 0 280px;
+  scroll-snap-align: start;
+  background: rgba(255, 255, 255, 0.10);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(255, 200, 60, 0.55);
+  border-radius: 20px;
+  padding: 24px 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.35), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+  color: #fff;
+}
+
+.svc-card h3 {
+  color: #ffc83c;
+  font-size: 1.2rem;
+  margin: 0 0 12px;
+}
+
+.svc-card p {
+  font-size: 1rem;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.svc-book {
+  text-align: center;
+  margin-top: 12px;
+}

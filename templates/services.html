@@ -1,14 +1,18 @@
-{% extends 'base.html' %}
+{% extends "base.html" %}
+
 {% block title %}Services{% endblock %}
+
 {% block content %}
-<main>
-    <h2>Our Services</h2>
-    <div class="grid">
-        {% for s in services %}
-        <div class="card"><h3>{{ s.name }}</h3><p>{{ s.description }}</p></div>
-        {% empty %}<p>Services coming soon.</p>
-        {% endfor %}
+<main class="svc-wrap">
+  <h2 class="svc-title">Our Services</h2>
+  <div class="svc-row">
+    {% for s in services %}
+    <div class="svc-card">
+      <h3>{{ s.name }}</h3>
+      <p>{{ s.description }}</p>
     </div>
-    <p><a class="btn" href="{% url 'booking' %}">Make a Booking</a></p>
+    {% endfor %}
+  </div>
+  <p class="svc-book"><a class="btn" href="{% url 'booking' %}">Make a booking</a></p>
 </main>
 {% endblock %}
