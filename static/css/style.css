@@ -1018,3 +1018,14 @@ html {
   text-align: center;
   margin-top: 12px;
 }
+
+.sv-wrap { max-width: 1100px; margin: 40px auto; padding: 0 16px; }
+.sv-title { text-align: center; color: #fcd116; font-size: 2.2rem; margin-bottom: 8px; }
+.sv-lead { text-align: center; color: #fff; margin-bottom: 28px; }
+.sv-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; }
+.sv-card { background: rgba(255,255,255,0.08); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border: 1px solid #fcd116; border-radius: 16px; padding: 18px; color: #fff; box-shadow: 0 6px 20px rgba(0,0,0,0.35); }
+.sv-card img { width: 100%; border-radius: 12px; margin-bottom: 10px; }
+.sv-card h3 { color: #fcd116; margin: 0 0 8px; }
+.sv-price { color: #fcd116; font-weight: bold; }
+.sv-order { text-align: center; margin-top: 28px; color: #fff; }
+.sv-order a { color: #fcd116; }
